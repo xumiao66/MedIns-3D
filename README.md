@@ -1,13 +1,15 @@
-# Medins-3D Hand Demo
+# Medins-3D Demo
 
-This repository contains demo code for hand reconstruction, instrument segmentation, coarse 6DoF instrument pose estimation, and hand-instrument alignment.
+This repository contains part of the demo code for hand reconstruction, instrument segmentation, coarse 6DoF instrument pose estimation, and hand-instrument alignment.
 
 ## Data
 
-相关数据开源在“通过网盘分享的文件：Medins-3D  
-链接: https://pan.baidu.com/s/1MweLP5d3A6o6T1JZNY-y8Q”
+The related data is publicly available via Baidu Netdisk:
 
-Google Drive 版本之后开放。
+Shared file: Medins-3D  
+Link: https://pan.baidu.com/s/1MweLP5d3A6o6T1JZNY-y8Q
+
+The Google Drive version will be released later.
 
 ## Usage
 
